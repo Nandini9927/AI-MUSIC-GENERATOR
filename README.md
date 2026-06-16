@@ -22,24 +22,6 @@ Users can:
 - NumPy 
 - Tkinter 
 
-##  Project Structure
-AI-MUSIC-GENERATOR/
-│
-├── gui.py
-├── generate.py
-├── train_model.py
-├── preprocess.py
-├── create_sequences.py
-├── music_model.keras
-├── notes.pkl
-├── network_input.pkl
-├── network_output.pkl
-├── generated_music.mid
-├── requirements.txt
-│
-└── assets/
-└── screenshots
-
 ##  How to Run
 
 ```bash
