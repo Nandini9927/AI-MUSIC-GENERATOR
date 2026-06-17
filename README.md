@@ -12,7 +12,7 @@ Users can:
 -  Multiple instrument support (Piano, Guitar, Violin, Flute, Trumpet)
 -  Temperature control for creativity tuning
 -  Simple and interactive Tkinter GUI
--  Fast music generation
+-  Fast music generation 
 -  Output saved as playable MIDI file
 
 ##  Tech Stack
